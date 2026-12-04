@@ -1,1 +1,1 @@
-This is a repository for basic python codes 
+This is a repository of basic python codes 
